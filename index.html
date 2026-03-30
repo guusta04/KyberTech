@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyber Tech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CADASTRO -->
+
+    <div id="cadastroTela">
+
+        <div class="cadastroBox">
+
+            <h2>Cadastro</h2>
+
+            <label>Nome</label>
+            <input id="cadNome">
+
+            <label>Email</label>
+            <input id="cadEmail">
+
+            <label>Senha</label>
+            <input type="password" id="cadSenha">
+
+            <button onclick="cadastrar()">Entrar no site</button>
+
+        </div>
+
+    </div>
+
+    <header>
+
+        <div class="menuIcon" onclick="abrirMenu()">☰</div>
+
+        <div class="logo">KYBER TECH</div>
+
+        <div class="busca">
+            <input id="pesquisa" placeholder="Buscar produto">
+            <button onclick="buscar()">🔍</button>
+        </div>
+
+        <div class="cartIcon" onclick="abrirCarrinho()">
+            🛒 <span id="cartCount" class="cartCount">0</span>
+        </div>
+
+    </header>
+
+    <!-- MENU -->
+
+    <div class="menu" id="menu">
+
+        <h3>Menu</h3>
+
+        <a onclick="abrirPagina('home')">Home</a>
+        <a onclick="abrirPagina('produtos')">Produtos</a>
+        <a onclick="abrirPagina('ofertas')">Ofertas</a>
+        <a onclick="abrirPagina('historico')">Histórico de Compras</a>
+        <a onclick="abrirPagina('contato')">Contato</a>
+
+        <button onclick="fecharMenu()">Fechar</button>
+
+    </div>
+
+    <!-- CARRINHO -->
+
+    <div class="carrinho" id="carrinho">
+
+        <h2>Carrinho</h2>
+
+        <div id="itensCarrinho"></div>
+
+        <p id="total"></p>
+
+        <button onclick="abrirCheckout()">Finalizar Compra</button>
+        <button onclick="fecharCarrinho()">Fechar</button>
+
+        <hr>
+
+        <div id="checkout">
+
+            <h3>Finalizar Pedido</h3>
+
+            <label>Nome</label>
+            <input id="nomeCliente">
+
+            <label>Endereço</label>
+            <input id="enderecoCliente">
+
+            <label>Pagamento</label>
+
+            <select id="pagamento">
+                <option>Cartão de Crédito</option>
+                <option>Cartão de Débito</option>
+                <option>Pix</option>
+                <option>Boleto</option>
+            </select>
+
+            <button onclick="finalizarCompra()">Confirmar Pedido</button>
+
+        </div>
+
+    </div>
+
+    <!-- CARROSSEL -->
+
+    <div class="carrossel">
+
+        <button class="btnCarrossel prev" onclick="mudarSlide(-1)">❮</button>
+
+        <div class="slides" id="slides">
+
+            <div class="slide"><img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5"></div>
+            <div class="slide"><img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7"></div>
+            <div class="slide"><img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7"></div>
+
+        </div>
+
+        <button class="btnCarrossel next" onclick="mudarSlide(1)">❯</button>
+
+    </div>
+
+    <!-- HOME -->
+
+    <div class="pagina ativa" id="home">
+
+        <h2>Produtos em destaque</h2>
+        <div class="produtos" id="homeProdutos"></div>
+
+    </div>
+
+    <!-- PRODUTOS -->
+
+    <div class="pagina" id="produtos">
+
+        <h2>Categorias</h2>
+
+        <div class="categorias">
+            <button class="cat" onclick="mostrarCategoria('headset')">Headsets</button>
+            <button class="cat" onclick="mostrarCategoria('teclado')">Teclados</button>
+            <button class="cat" onclick="mostrarCategoria('hardware')">Peças de PC</button>
+        </div>
+
+        <div class="produtos" id="listaProdutos"></div>
+
+    </div>
+
+    <!-- OFERTAS -->
+
+    <div class="pagina" id="ofertas">
+
+        <h2>🔥 Ofertas</h2>
+
+        <div class="oferta">
+            <img src="https://m.media-amazon.com/images/I/61LtuGzXeaL.jpg">
+            <div>
+                <h3>Mouse Gamer Logitech</h3>
+                <p class="precoGrande">R$ 89,90</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- HISTORICO -->
+
+    <div class="pagina" id="historico">
+
+        <h2>Histórico de Compras</h2>
+        <div id="listaHistorico"></div>
+
+    </div>
+
+    <!-- CONTATO -->
+
+    <div class="pagina" id="contato">
+
+        <div class="contato">
+
+            <h2>Contato</h2>
+
+            <p><b>Telefone:</b> (19) 99999-9999</p>
+            <p><b>Email:</b> contato@kybertech.com</p>
+            <p><b>Endereço:</b> Campinas - SP</p>
+
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
